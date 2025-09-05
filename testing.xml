@@ -1,0 +1,11 @@
+<suite name="DemoQA Suite">
+  <test name="DemoQA Tests">
+    <classes>
+      <class name="tests.CheckBoxTest"/>
+      <class name="tests.WebTablesTest"/>
+      <class name="tests.DynamicPropertiesTest"/>
+      <class name="tests.FileUploadTest"/>
+      <class name="tests.DatePickerTest"/>
+    </classes>
+  </test>
+</suite>
